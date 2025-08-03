@@ -37,3 +37,9 @@
       localStorage.setItem("pass", pass);
       alert("Registered successfully!");
     }
+	    function login() {
+      const user = document.getElementById("loginUser").value;
+      const pass = document.getElementById("loginPass").value;
+      const storedUser = localStorage.getItem("user");
+      const storedPass = localStorage.getItem("pass");
+
