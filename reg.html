@@ -42,4 +42,10 @@
       const pass = document.getElementById("loginPass").value;
       const storedUser = localStorage.getItem("user");
       const storedPass = localStorage.getItem("pass");
-
+     
+		     if (user === storedUser && pass === storedPass) {
+        document.getElementById("message").textContent = "Login successful!";
+      } else {
+        document.getElementById("message").textContent = "Invalid credentials!";
+      }
+    }
