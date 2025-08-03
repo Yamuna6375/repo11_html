@@ -30,3 +30,10 @@
   </div>
 
   <script>
+	   function register() {
+      const user = document.getElementById("regUser").value;
+      const pass = document.getElementById("regPass").value;
+      localStorage.setItem("user", user);
+      localStorage.setItem("pass", pass);
+      alert("Registered successfully!");
+    }
